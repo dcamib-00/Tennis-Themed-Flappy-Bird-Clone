@@ -15,9 +15,13 @@ Key Technical Features:
 
 How to Run Locally:
 
-1. Clone the repository - git clone 
-2. Install dependencies
-3. Launch the game
+1. Clone the repository - git clone https://github.com/dcamib-00/Tennis-Themed-Flappy-Bird-Clone.git
+                          cd Tennis-Themed-Flappy-Bird-Clone
+3. Install dependencies - pip install -r requirements.txt
+4. Launch the game - python __main__.py
 
 Controls:
 SPACE - Flap wings upward / restart game
+
+Camila P @dcamib-00
+High School Student Developer, Class of 2029 | IB MYP Personal Project
