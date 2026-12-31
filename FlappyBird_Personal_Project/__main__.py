@@ -1,5 +1,5 @@
 import pygame
-import game
+import src.game as game
 import os
 
 SCREEN_WIDTH = 500
@@ -13,7 +13,7 @@ pygame.init()
 pygame.mixer.init()
 pygame.mixer.set_num_channels(16)
 
-pygame.mixer.music.load(os.path.join("sounds", "music.mp3"))
+pygame.mixer.music.load(os.path.join("assets/sounds", "music.mp3"))
 pygame.mixer.music.set_volume(0.6)
 pygame.mixer.music.play(-1)
 
